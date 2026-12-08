@@ -28,7 +28,7 @@ pub fn show(conn: DbConn, id: i32) -> Json<Value> {
 
   Json(json!({
       "status": status,
-      "result": result.get(0),
+      "result": result.get(1),
   }))
 }
 
